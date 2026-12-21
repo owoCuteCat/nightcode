@@ -1,0 +1,10 @@
+{
+  "distros": {
+    "windows-x86_64": {
+      "version": "2.0.101497",
+      "url": "https://development.dl2.discordapp.net/distro/phoenix/development/win/x64/2.0.101497/full.distro",
+      "sha256": "97dd748fc64a730525a66c69980e1bc2e660943b9736891f3b19c3b410555933",
+      "size": 240737107
+    }
+  }
+}

@@ -1,0 +1,527 @@
+[
+  {
+    "name": "always-expand-roles",
+    "description": "プロフィールのポップアウトでロール一覧を常に展開する（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "always-super",
+    "description": "追加するリアクションをすべてスーパーリアクションとして送信する",
+    "format": "wasm"
+  },
+  {
+    "name": "anonymise-file-names",
+    "description": "アップロードする添付ファイルの名前を、拡張子を残したまま匿名化する",
+    "format": "wasm"
+  },
+  {
+    "name": "bigger-stream-preview",
+    "description": "ユーザーのメニューから、その人の配信プレビューをフルサイズで開く（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "block-keywords",
+    "description": "指定した単語やパターンを含むメッセージを隠す",
+    "format": "wasm"
+  },
+  {
+    "name": "blur-nsfw",
+    "description": "NSFWチャンネルの画像・動画・GIFをクリックするまでぼかす",
+    "format": "wasm"
+  },
+  {
+    "name": "call-timer",
+    "description": "ボイス通話に参加している時間を表示する（デスクトップ、再起動後に有効）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "clear-urls",
+    "description": "送受信するリンクからトラッキング用のパラメーターを取り除く",
+    "format": "wasm"
+  },
+  {
+    "name": "collapse-channels",
+    "description": "ヘッダーのボタンかショートカットで、チャンネルリストをサーバー一覧まで折りたたんだり戻したりする",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "ctrl-enter-send",
+    "description": "Enterで改行し、Ctrl+Enterで送信する（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "custom-activity",
+    "description": "プレイ中・参戦中・再生中・視聴中・配信中のアクティビティを、詳細・状態・時間・画像・パーティー・ボタンまで、プレビューを見ながら自由に設定する。アカウントのメニューの「アクティビティを設定」から開きます（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "dearrow",
+    "description": "DeArrowを使って埋め込み内のYouTubeのタイトルとサムネイルを置き換える",
+    "format": "wasm"
+  },
+  {
+    "name": "desktop-themes",
+    "description": "デスクトップ版Phoenixで.theme.cssテーマをライブで適用する",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "disable-call-idle",
+    "description": "1人きりのDM通話からDiscordが3分後に退出したり、サーバーのAFKで放置中のメンバーを移動・切断したりするのを止める（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "double-click-voice-channel",
+    "description": "ボイスチャンネルへの参加をシングルクリックではなくダブルクリックにする",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "emoji-spam",
+    "description": "メッセージに一連の絵文字でリアクションするか、文字の絵文字で単語をつづる",
+    "format": "wasm"
+  },
+  {
+    "name": "fakenitro",
+    "description": "Nitro の配信画質・テーマ・アプリアイコンを解放し、カスタム絵文字やスタンプをリンクで送り、偽の絵文字・スタンプ・GIF を本物のように表示する",
+    "format": "wasm"
+  },
+  {
+    "name": "favorite-anything",
+    "description": "画像・画像リンク・動画にGIFのお気に入りスターを追加する（Windows、x86-64 Linux、AndroidとiOSのメディアビューアー）",
+    "platform": [
+      "android",
+      "ios",
+      "windows-x86_64",
+      "linux-x86_64"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "fix-embeds",
+    "description": "X/Twitter・Instagram・TikTokとカスタム指定のリンクを、埋め込みが表示されるリンクに書き換える",
+    "format": "wasm"
+  },
+  {
+    "name": "font-changer",
+    "description": "デスクトップではDiscordのフォントを変更し、Androidではフォントをインポートする",
+    "platform": [
+      "android",
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "game-activity-toggle",
+    "description": "ミュートボタンの隣にゲームアクティビティのボタンを追加する（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "gif-names",
+    "description": "GIFに名前を付けてメッセージ内の:name:で送信できるようにし、すべての名前をライブラリで管理する",
+    "format": "wasm"
+  },
+  {
+    "name": "gif-paste",
+    "description": "ピッカーで選んだGIFを送信せずにメッセージ欄に入れる（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "gif-shuffle",
+    "description": "GIFピッカーに、お気に入りのGIFをランダムに送信するボタンを追加する",
+    "format": "wasm"
+  },
+  {
+    "name": "global-badges",
+    "description": "他のDiscordクライアントModのユーザーバッジをプロフィールに表示する",
+    "warning": "Equibadges（badges.equicord.org）からバッジを取得する",
+    "format": "wasm"
+  },
+  {
+    "name": "hide-composer-buttons",
+    "description": "メッセージ欄の余分なボタン（ギフト、ボイスメッセージなど）を隠す",
+    "format": "wasm"
+  },
+  {
+    "name": "ignore-calls",
+    "description": "選んだ相手やDMからの着信、またはすべての着信を消音する",
+    "format": "wasm"
+  },
+  {
+    "name": "invisible-detector",
+    "description": "オフラインに見えるのに入力・メッセージ送信・リアクション・ボイス参加をした人に、目のマークを付ける。/invisible で一覧を見られる",
+    "format": "wasm"
+  },
+  {
+    "name": "mark-all-read",
+    "description": "サーバーリストの一番上に、手前のアカウントの全部のサーバーをまとめて既読にするボタンを置く（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "member-count",
+    "description": "サーバーリストのツールチップに、サーバーのメンバー数とオンライン数を表示する",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "message-latency",
+    "description": "送信に時間がかかったメッセージのヘッダーに時計マークを付ける",
+    "format": "wasm"
+  },
+  {
+    "name": "message-logger",
+    "description": "削除されたメッセージと編集履歴を残す",
+    "format": "wasm"
+  },
+  {
+    "name": "message-tags",
+    "description": "テキストをタグとして保存し、/nameで送信またはショートカットで入力できるようにする（/tagsで管理）",
+    "format": "wasm"
+  },
+  {
+    "name": "more-quick-reactions",
+    "description": "メッセージのホバーバーにクイックリアクションをより多く表示する",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "native-titlebar",
+    "description": "Discordのウィンドウボタンの代わりにシステムのタイトルバーとウィンドウ枠を使う（Linux、再起動後に適用）",
+    "platform": [
+      "linux"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "new-guild-settings",
+    "description": "新しいサーバーに参加したときにミュートと通知の設定を自動で適用する",
+    "format": "wasm"
+  },
+  {
+    "name": "no-accidental-calls",
+    "description": "DM上部の通話ボタンを隠し、誤タップで相手を呼び出さないようにする",
+    "format": "wasm"
+  },
+  {
+    "name": "no-ads",
+    "description": "DMリストのNitro・ショップ・クエストと、メッセージ欄のギフトボタンを隠す",
+    "format": "wasm"
+  },
+  {
+    "name": "no-animations",
+    "description": "Discordのさまざまなアニメーションをオフにする（デスクトップ）",
+    "platform": [
+      "windows-x86_64",
+      "linux-x86_64",
+      "macos-x86_64"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "no-blocked-messages",
+    "description": "ブロックした（必要に応じて無視した）ユーザーのメッセージを完全に非表示にする",
+    "format": "wasm"
+  },
+  {
+    "name": "no-f1",
+    "description": "F1キーでDiscordのヘルプページが開かないようにする（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "no-haptics",
+    "description": "アプリ全体の触覚フィードバックとバイブレーションを無効にする",
+    "platform": [
+      "mobile"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "no-pending-count",
+    "description": "受信したフレンド申請とメッセージリクエストのバッジの件数を隠す（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "no-profile-themes",
+    "description": "プロフィールテーマ、エフェクト、アバターデコレーション、名前のスタイルを取り除く",
+    "format": "wasm"
+  },
+  {
+    "name": "no-reply-mention",
+    "description": "返信時に返信先の相手へメンションが飛ばないようにする",
+    "format": "wasm"
+  },
+  {
+    "name": "no-telemetry",
+    "description": "Discordの分析イベントとクライアントメトリクスをブロックする",
+    "format": "wasm"
+  },
+  {
+    "name": "notification-volume",
+    "description": "通知・通話などのアプリのサウンドを小さい音量で鳴らす",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "platform-indicators",
+    "description": "相手が PC・スマホ・Web・ゲーム機のどれから接続しているかを表示する",
+    "format": "wasm"
+  },
+  {
+    "name": "quest-completer",
+    "description": "Discordのクエストを自動でクリアして報酬まで受け取る",
+    "format": "wasm"
+  },
+  {
+    "name": "questify",
+    "description": "新しいクエストと完了したクエストを通知し、不要なクエストを隠す",
+    "format": "wasm"
+  },
+  {
+    "name": "quick-delete",
+    "description": "確認なしで自分のメッセージを削除するメッセージアクションを追加する",
+    "format": "wasm"
+  },
+  {
+    "name": "read-all",
+    "description": "サーバーリストのホームの下に、すべてのサーバーを既読にするボタンを追加する（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "relationship-notifier",
+    "description": "フレンドリストから誰かが消えたときや、サーバーから外れたときに通知して、履歴に残す（自分でした操作は知らせない）",
+    "format": "wasm"
+  },
+  {
+    "name": "reverse-image-search",
+    "description": "メッセージメニューから、メッセージ内の画像をウェブで検索する",
+    "format": "wasm"
+  },
+  {
+    "name": "scroll-speed-fix",
+    "description": "Discordを拡大表示しているとき、メッセージやDMでマウスホイールのスクロールが遅くなる問題を修正する（Linuxデスクトップ）",
+    "platform": [
+      "linux"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "send-and-forget",
+    "description": "メッセージを1つのチャンネルまたはDMに転送したあとも、現在のチャンネルに留まる（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "send-timestamps",
+    "description": "`13:37`や`1:37pm`のようにバッククォートで囲んだ時刻を、送信時にDiscordのタイムスタンプに変換する",
+    "format": "wasm"
+  },
+  {
+    "name": "server-list-indicators",
+    "description": "デスクトップのサーバーリストのホームの下に、オンラインのフレンド数とサーバー数を表示する",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "session-notifier",
+    "description": "アカウントが新しいデバイスでログインしたときに通知する",
+    "format": "wasm"
+  },
+  {
+    "name": "show-me-your-name",
+    "description": "ニックネームや表示名の横にユーザー名を表示する",
+    "format": "wasm"
+  },
+  {
+    "name": "show-timeout-duration",
+    "description": "ユーザー名の横にタイムアウトの残り時間を表示する",
+    "format": "wasm"
+  },
+  {
+    "name": "silent-message-toggle",
+    "description": "常に、またはプレフィックスで始まる場合に、誰にも通知せずメッセージを送信する",
+    "format": "wasm"
+  },
+  {
+    "name": "silent-typing",
+    "description": "入力中であることを誰にも送らないようにする（サインイン中のすべてのアカウント、デスクトップ）",
+    "format": "wasm"
+  },
+  {
+    "name": "soundboard",
+    "description": "パソコンの音声ファイル（mp3・wav・ogg・m4a・flac）を通話に流せるサウンドボード。ノイズ抑制を通さずに混ぜるので曲もきれいに届きます。音ごとの音量・どのアプリからでも効くショートカット・試聴つき。チャットバーのボタンから開きます（Windows）",
+    "platform": [
+      "windows"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "spoiler-mode",
+    "description": "送信するものすべてを自動でスポイラーにするトグルを追加する",
+    "format": "wasm"
+  },
+  {
+    "name": "spotify-song-name",
+    "description": "Spotify で聴いているとき、メンバーリストの名前の下に「Spotify」ではなく曲名を表示する（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "spotify-tweaks",
+    "description": "通話中もSpotifyの再生を続け、退席中もそのアクティビティを表示し続ける",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "stream-overlay-mode",
+    "description": "配信（Go Live）の映像を、自分で選んだ枠の画像の緑の部分にはめ込んで流す。配信の画面選びの右下、歯車の横のボタンで切り替えます。枠の画像がまだなければ、最初に押したときに選べます（Windows）",
+    "platform": [
+      "windows"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "stream-replay",
+    "description": "見ている画面共有の直前 30 秒（15 秒〜2 分）をメモリに貯めておき、チャンネルの上のボタンかショートカットで MP4 に保存する。いまは映像だけで音声なし（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "streaming-status",
+    "description": "ステータスメニューの「配信中」で、Twitch や YouTube の配信中（紫のステータスとタイトル・リンク）をプロフィールに表示する（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "taptap",
+    "description": "メッセージをダブルタップで返信し、自分のメッセージなら編集する",
+    "format": "wasm"
+  },
+  {
+    "name": "text-replace",
+    "description": "検索と置換のルールで送信するメッセージを書き換える",
+    "format": "wasm"
+  },
+  {
+    "name": "textfx",
+    "description": "チャットバーのボタンから、色付き文字・太字・見出し・飾り文字などをプレビューを見ながら作って、入力欄に入れられます",
+    "format": "wasm"
+  },
+  {
+    "name": "translate",
+    "description": "メッセージメニューから、または選択したチャンネルのすべてのメッセージを、KagiかGoogleで翻訳する",
+    "format": "wasm"
+  },
+  {
+    "name": "typing-indicator",
+    "description": "誰かが入力中のとき、チャンネルリストのそのチャンネルの行の末尾に入力中アイコンを表示する（Windowsのデスクトップ版Phoenix）",
+    "platform": [
+      "windows"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "unsuppress-embeds",
+    "description": "メッセージメニューからメッセージの埋め込みを非表示にしたり再表示したりする",
+    "format": "wasm"
+  },
+  {
+    "name": "valid-user",
+    "description": "Phoenixが読み込んでいない人へのメンションが@unknown-userと表示される問題を直す",
+    "format": "wasm"
+  },
+  {
+    "name": "view-icons",
+    "description": "メディアビューアーで開いたアバターをコピー・保存できるようにする（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "view-raw",
+    "description": "メッセージの生テキストとJSONをビューアーで開く",
+    "format": "wasm"
+  },
+  {
+    "name": "voice-history",
+    "description": "VC に誰が何時に入って何時に抜けたか、画面共有やカメラ、フレンドのオンライン状態とゲームを記録する。VC を右クリックして「この VC の履歴」で見られます。記録はこの PC の中だけ（デスクトップ）",
+    "platform": [
+      "desktop"
+    ],
+    "format": "wasm"
+  },
+  {
+    "name": "voice-indicator",
+    "description": "見えるボイスチャンネルにいる人の名前の横にスピーカーアイコンを表示する",
+    "format": "wasm"
+  },
+  {
+    "name": "voice-tts",
+    "description": "打った文字を声にして通話に流す読み上げ。AivisSpeech・VOICEVOX・Google の日本語・英語の人が話す日本語から声を選べ、「おまかせ」なら使える声を自動で選びます。チャットバーのボタンから使えるほか、;; で始まるメッセージを読み上げることもできます（Windows）",
+    "platform": [
+      "windows"
+    ],
+    "format": "wasm"
+  }
+]
